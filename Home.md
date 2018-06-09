@@ -19,3 +19,9 @@ received.
 
 We are actively involved in academic research, implementation of solutions and advocacy
 relating to judicial reforms.
+
+# Useful Reads
+1. For an explanation of how Daksh data is collected and an overview of the database, read http://dakshindia.org/Daksh_Justice_in_India/19_chapter_01.xhtml#_idTextAnchor087 this also includes some static analyses using the database.
+2. To read about recommendations made based on the database collected by DAKSH, please go through http://dakshindia.org/Daksh_Justice_in_India/20_chapter_02.xhtml#_idTextAnchor115
+3. Read about how can the DAKSH database be used to understand case flows and how case flows can help understanding of case flows can help improve the functioning of courts http://dakshindia.org/Daksh_Justice_in_India/23_chapter_02.xhtml#_idTextAnchor127
+4. Impact of having eCourts! http://dakshindia.org/state-of-the-indian-judiciary/13_chapter_03.html#_idTextAnchor067
