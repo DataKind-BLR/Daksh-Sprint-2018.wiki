@@ -1,0 +1,21 @@
+# [DAKSH](http://dakshindia.org/)
+DAKSH is a Bengaluru based civil society organization that undertakes research and activities to
+promote accountability and better governance in India. DAKSH is currently studying the
+problem of pendency of cases in the Indian legal system with the aim of suggesting sustainable
+solutions based on quantitative research and empirical legal methods. We approach this from the
+perspective of judicial efficiency, process, administration, and management.
+
+For this purpose, DAKSH has put together India’s only public database on the functioning of the
+judiciary in India. The database now contains case records collected from the Supreme Court, 24
+High Courts and over 3,300 subordinate courts. This data is frequently used by many researchers
+and policy analysts. Most recently, the DAKSH team contributed to the chapter ‘Ease of Doing
+Business’ Next Frontier: Time Justice’ in the Annual Economic Survey 2017-18 brought out by
+Mr. Arvind Subramanian, Chief Economic Advisor to the Government of India.
+
+Their “The State of the Indian Judiciary: A Report,” 2016 has been widely appreciated to have
+broken new ground in the area of judicial studies. Our second report titled, “Approaches to
+Justice in India: A Report by DAKSH, 2017” released in November 2017 has been very well
+received.
+
+We are actively involved in academic research, implementation of solutions and advocacy
+relating to judicial reforms.
